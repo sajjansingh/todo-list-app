@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+  transition: 0.3s;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app {
+  background: #fff;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  width: 90%;
+  max-width: 420px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#themeToggle {
+  border: none;
+  background: #667eea;
+  color: white;
+  font-size: 1.2rem;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.task-input {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+}
+
+#addBtn {
+  padding: 10px 15px;
+  border: none;
+  background: #667eea;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#addBtn:hover {
+  background: #5646c5;
+}
+
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.filter {
+  flex: 1;
+  border: none;
+  background: #eee;
+  margin: 0 5px;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.filter.active {
+  background: #667eea;
+  color: white;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f8f8;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+li.completed span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  border: none;
+  cursor: pointer;
+  padding: 5px 8px;
+  border-radius: 5px;
+}
+
+.edit {
+  background: #ffa502;
+  color: #fff;
+}
+
+.delete {
+  background: #e84118;
+  color: #fff;
+}
+
+.clear {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #e84118;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Dark Mode */
+body.dark {
+  background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+  color: #f1f1f1;
+}
+
+body.dark .app {
+  background: #2e2e3f;
+  color: #f1f1f1;
+}
+
+body.dark li {
+  background: #3a3a4d;
+}
+
+body.dark #themeToggle {
+  background: #ffa502;
+}
